@@ -1,0 +1,15 @@
+export const FIELD_CONFIG = Object.freeze({
+  maxFileBytes: 10 * 1024 * 1024,
+  maxFilesPerReport: 8,
+  maxImagePixels: 40_000_000,
+  allowedImageFormats: Object.freeze(["jpeg", "png"]),
+  perceptualHashDistance: 8,
+  blurVarianceMinimum: 80,
+  brightnessMinimum: 40,
+  brightnessMaximum: 220,
+  gpsLowAccuracyMeters: 50,
+  gpsFarMeters: 100,
+  signedUrlSeconds: 300,
+  reportPageSize: 50,
+  maxStatusReportIds: 100,
+});
